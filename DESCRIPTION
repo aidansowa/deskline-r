@@ -1,0 +1,21 @@
+Package: deskline
+Title: Client for the Deskline Unified API
+Version: 0.1.0
+Authors@R: c(person("Aidan", "Sowa", role = c("aut", "cre"),
+    email = "aidansowa@deskline.dev"),
+    person("Deskline LLC", role = "cph"))
+Description: R client for the Deskline unified API. Connect
+    business tools through Vault and read and write normalized
+    records through REST dispatch, with custom fields, reports,
+    webhooks, a change feed, typed errors, auto-pagination, and
+    default idempotency keys on writes.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: httr2, jsonlite, digest
+Suggests: testthat (>= 3.0.0)
+URL: https://deskline.dev, https://deskline.dev/docs/sdk,
+    https://github.com/aidansowa/deskline-r,
+    https://aidansowa.r-universe.dev/deskline
+BugReports: https://github.com/aidansowa/deskline-r/issues
+Config/testthat/edition: 3
